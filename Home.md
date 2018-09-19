@@ -2,7 +2,7 @@ Welcome to the ARTrainer wiki!
 
 Links:
 
-Nextion:
+Nextion:# 
 https://www.itead.cc/wiki/Nextion_Instruction_Set#rest:_Reset_Nextion_device
 https://www.itead.cc/wiki/Nextion_Instruction_Set
   
